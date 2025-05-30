@@ -1,14 +1,14 @@
-# Database 
+# 🛢 Database 
 
 this Application uses [PostgrSQL](https://www.postgresql.org/).
 
-## Schema
+## 🛠️ Schema
 
 The Schema is defined in `db/init.sql`, which creates the different Tables:
 
 * `users`, `products`, `wishlists`, `carts`, `orders`, ...
 
-## Configuration
+## ⚙️ Configuration
 
 In Docker Compose we use the `postgres:16` image and the following enironment:
 
@@ -19,7 +19,7 @@ environment:
   POSTGRES_PASSWORD: postgres
 ```
 
-## Connect via NodeJS
+## 💬 Connect via NodeJS
 
 ```js
 const { Pool } = require('pg');
