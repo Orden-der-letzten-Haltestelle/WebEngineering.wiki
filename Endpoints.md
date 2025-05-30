@@ -1,8 +1,8 @@
-# Enpoints
+# 📍 Enpoints
 
 Endpoints missing: `auth`
 
-## Needed Endpoints
+## 📋 Needed Endpoints
 
 * /products GET
 * /products/:id GET POST PUT DELETE
@@ -14,6 +14,6 @@ Endpoints missing: `auth`
 * /wishlist/:id/items GET POST PUT DELETE
 * /wishlist/:id/permissions GET POST PUT DELETE
 
-## Details for each Endpoints
+## 🧾 Details for each Endpoints
 
 will be implemented
