@@ -1,13 +1,13 @@
-# Webshop
+# 🛒 Webshop
 DHBW Projekt for Web Engineering
 
-## Dependencies
+## 💿 Dependencies
 
 You need to have [Docker](https://www.docker.com/) installed on your system and it should be running during development.
 
 You will also need to have [Node.js](https://nodejs.org/en) installed.
 
-## Local Development
+## 💻 Local Development
 
 To update the Docker image and containers run:
 
@@ -19,12 +19,12 @@ This will:
 - build the application in docker containers
 - start the server
 
-### Links
+### 🔗 Links
 
 * Access frontend: [http://localhost:3000](http://localhost:3000)
 * Access backend: [http://localhost:3000/api](http://localhost:3000/api)
 
-### Project Structure
+### 📁 Project Structure
 
 ```bash
 ├── app/                    # Node.js server
@@ -38,7 +38,7 @@ This will:
 └── start.bat               # Startup Script
 ```
 
-## Tech Stack
+## 📚 Tech Stack
 | Link                                     | Description            |
 | ---------------------------------------- | ---------------------- |
 | [Node.js](https://nodejs.org/en)         | Runtime Environment    |
