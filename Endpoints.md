@@ -4,6 +4,8 @@ Endpoints missing: `auth`
 
 ## 📋 Needed Endpoints
 
+Are Ideas
+
 * /products GET
 * /products/:id GET POST PUT DELETE
 * /user/cart GET POST PUT DELETE
