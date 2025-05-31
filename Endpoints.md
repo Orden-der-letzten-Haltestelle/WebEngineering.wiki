@@ -20,9 +20,8 @@ Are Ideas
 * /wishlist/items/:id GET POST PUT DELETE
 * /wishlist/permissions/:id GET POST PUT DELETE
 
-|Action|Endpoint|Role|Payload|Description|
------------------
-|||||||
+|Action|Endpoint|Role|Payload|Description| 
+|-|-|-|-|-|
 
 ## 🧾 Details for each Endpoints
 
