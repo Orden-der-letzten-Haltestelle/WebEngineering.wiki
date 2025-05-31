@@ -6,13 +6,13 @@ Endpoints missing: `auth`
 
 Are Ideas
 
-* /products GET
+* /products GET filter
 * /products/:id GET POST PUT DELETE
-* /user/cart GET POST PUT DELETE
-* /user/cart/item GET POST PUT DELETE
+* /user/cart GET DELETE buy
+* /user/cart/item POST PUT DELETE
 * /user/order GET
 * /wishlist GET
-* /wishlist/:id GET DELETE
+* /wishlist/:id GET POST PUT DELETE
 * /wishlist/:id/items GET POST PUT DELETE
 * /wishlist/:id/permissions GET POST PUT DELETE
 
