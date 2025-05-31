@@ -1,12 +1,8 @@
 # 📍 Enpoints
 
-Endpoints missing: `auth`
+We have two different kinds of Roles. We have the webshop roles `admin` and `user` and also custome roles for wishlists: `owner`, `write` and ´read´.
 
 ## 📋 Needed Endpoints
-
-To Do:
-
-* Autorisierungs Endpoint (Entscheidungsinstanz ob user berechtigt ist auf anderen [Action] Enpoint zuzugreifen)
 
 | Action | Endpoint                                 | Role  | Payload    | Description                                |
 | ------ | ---------------------------------------- | ----- | ---------- | ------------------------------------------ |
