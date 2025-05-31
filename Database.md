@@ -71,6 +71,7 @@ int id PK
 int wishlist_id FK
 int user_id FK
 int product_id FK
+int amount
 timestamp created_at
 }
 
