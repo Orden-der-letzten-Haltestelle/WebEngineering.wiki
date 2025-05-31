@@ -18,7 +18,7 @@ int id PK
 varchar name
 text password_hash
 bool verified
-bool is banned
+bool is_banned
 int role_id FK
 timestamp created_at
 timestamp last_login
