@@ -1,2 +1,3 @@
 # Klassendiagramm (Objekte)
-![klassendiagram](https://github.com/user-attachments/assets/afa5052a-8b62-41a8-b9ae-a2a1f802ca43)
+
+![klassendiagram](https://github.com/user-attachments/assets/923c023a-77be-4e5d-82fa-2c8db71ef256)
