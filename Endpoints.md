@@ -9,22 +9,22 @@ We have two different kinds of Roles. We have the webshop roles `admin` and `use
 | GET    | `/api/product`                           | user  |            | All products                               |
 | GET    | `/api/product?name={name}&minPrice={x}&maxPrice={y}` | user  |            | All products in Price Range and including the name               |
 | GET    | `/api/product/:productId`                       | user  |            | Single product                             |
-| POST   | `/api/product`                           | admin | 📝 Product  | Create a product                           |
-| PUT    | `/api/product/:productId`                       | admin | 📝 Product  | Update a product                           |
+| POST   | `/api/product`                           | admin | 📝 Product  | Create a product (name, description, amount, price)                          |
+| PUT    | `/api/product/:productId`                       | admin | 📝 Product  | Update a product (name, description, amount, price)                    |
 | DELETE | `/api/product/:productId`                       | admin | ❌          | Delete a product                           |
 | GET    | `/api/cart`                              | user  |            | All products in own Cart                   |
 | DELETE | `/api/cart`                              | user  | ❌          | Delete all products of Cart                |
 | POST   | `/api/cart/product/:productId`                      | user  | 🖱️ | Add product to Cart (amount = 1)           |
-| PUT    | `/api/cart/product/:cartItemId`                  | user  | 📝 Amount   | Change amount of product                   |
+| PUT    | `/api/cart/product/:cartItemId?amount={amount}`                  | user  | 📝 | Change amount of product in your cart                   |
 | DELETE | `/api/cart/product/:cartItemId`                  | user  | ❌          | Remove product from Cart                   |
-| POST   | `/api/cart/buy`                          | user  | 🖱️ Products | Moves products of Cart into Order          |
+| POST   | `/api/cart/buy`                          | user  | 🖱️  | Moves products of Cart into Order          |
 | GET    | `/api/order`                             | user  |            | Shows all ordered products                 |
 | GET    | `/api/wishlist`                          | read  |            | All your Wishlists                         |
-| GET    | `/api/wishlist/:wishlistId`                      | read  |            | Single Wishlist                            |
+| GET    | `/api/wishlist/:wishlistId`                      | read  |            | Single Wishlist (with all items in it)                           |
 | POST   | `/api/wishlist`                          | owner | 📝 Wishlist | Create a Wishlist                          |
 | PUT    | `/api/wishlist/:wishlistId`                      | write | 📝 Wishlist | Update Wishlist (name, desc.)              |
-| POST   | `/api/wishlist/:wishlistId/item`                 | write | 🖱️ Product  | Add a product to a Wishlist (amount = 1)   |
-| PUT    | `/api/wishlist/item/:wishlistItemId`                 | write | 📝 Amount   | Change amount of product                   |
+| POST   | `/api/wishlist/:wishlistId/item?productId={...} `                 | write | 🖱️ | Add a product to a Wishlist (amount = 1)   |
+| PUT    | `/api/wishlist/item/:wishlistItemId?amount={amount}`                 | write | 📝 | Change amount of product                   |
 | DELETE | `/api/wishlist/item/:wishlistItemId`                 | write | ❌          | Remove product from Wishlist               |
 | POST   | `/api/wishlist/:wishlistId/permission`               | owner | 📝 User     | Add a user to a selected Wishlist          |
 | PUT    | `/api/wishlist/permission/:userWishlistRelationId`           | owner | 📝 Role     | Change role of a user                      |
