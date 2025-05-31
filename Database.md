@@ -91,6 +91,7 @@ int amount
 int user_id FK
 int product_id FK
 int status_id
+timestamp bought_at
 }
 ```
 
