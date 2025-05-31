@@ -7,7 +7,6 @@ this Application uses [PostgrSQL](https://www.postgresql.org/).
 The Schema is defined in `db/init.sql`, which creates the different Tables:
 
 * `users`, `products`, `wishlists`, `carts`, `orders`, ...
-* admins need to be able to block users (is not jet implemented in current db)
 
 ```mermaid
 erDiagram
@@ -19,6 +18,7 @@ int id PK
 varchar name
 text password_hash
 bool verified
+bool is banned
 int role_id FK
 timestamp created_at
 timestamp last_login
