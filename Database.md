@@ -156,6 +156,21 @@ FROM webshop.cartitems as c
 WHERE c.userId = {userId} AND c.bought = false;
 ```
 
+Gebe alle Items zurück, die der nutzer bereits erworben hat. (userId einfügen)
+```sql
+SELECT 
+	p.id as productId,
+	p.name,
+	p.description,
+	p.price,
+	c.amount as "Added amount",
+	c.addedat,
+	c.boughtat
+FROM webshop.cartitems as c
+	JOIN webshop.products as p ON p.id = c.productId
+WHERE c.userId = {userId} AND c.bought = true;
+```
+
 ## ⚙️ Configuration
 
 In Docker Compose we use the `postgres:16` image and the following enironment:
