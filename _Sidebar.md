@@ -4,5 +4,5 @@
     * [Struktur](Struktur)
     * [pgAdmin](pgAdmin)
     * [Beispiel querys](Beispiel Querys)
-    * [NodeJs Implementation](NodeJsImplementation)
+    * [NodeJs Implementation](NodeJs Implementation)
 * [Endpoints](Endpoints)
