@@ -95,6 +95,9 @@ int status_id
 timestamp bought_at
 }
 ```
+## ERM 
+Das ist in einem sql tool erstellt. Also datentypen sind ein wenig anders. Ist aber wie ich finde deutlich übersichtlicher.
+![image](https://github.com/user-attachments/assets/21e20f27-d896-41b5-9426-19c795860945)
 
 ## Data querys
 Gebe alle Nutzer und ihre informationen zurück. (TODO passwörter verschlüsseln.)
