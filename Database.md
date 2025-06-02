@@ -109,6 +109,7 @@ SELECT u.id, u.name, u.email, roles.rolename
   JOIN webshop.roles ON webshop.user_has_role.roleid = webshop.roles.id;
 ```
 Gebe alle wunschlisten eines Nutzers zurück und seine jeweilige rolle. ({userId} ersetzen)
+```sql
 SELECT 
 	u.id as userId, 
 	u.name as username, 
@@ -120,6 +121,7 @@ FROM webshop.user_wishlist_relation as wr
 	JOIN webshop.wishlists as w ON w.id = wr.wishlistId
 	JOIN webshop.wishlistroles as r ON r.id = wr.wishlistroleid 
 WHERE userId = {userId};
+```
 
 ## ⚙️ Configuration
 
