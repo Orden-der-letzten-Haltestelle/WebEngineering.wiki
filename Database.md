@@ -103,10 +103,10 @@ SELECT * FROM webshop.users;
 ```
 Gebe alle nutzer und ihre rollen aus
 ```sql
-SELECT u.id, u.name, u.email, roles.rolename 
-    FROM webshop.users as u 
-  JOIN webshop.user_has_role ON u.id = webshop.user_has_role.userId 
-  JOIN webshop.roles ON webshop.user_has_role.roleid = webshop.roles.id;
+SELECT u.id, u.name, u.email, r.rolename 
+FROM webshop.users as u 
+        JOIN webshop.user_has_role as ur ON u.id = ur.userId 
+        JOIN webshop.roles as r ON ur.roleid = r.id;
 ```
 Gebe alle wunschlisten eines Nutzers zurück und seine jeweilige rolle. ({userId} ersetzen)
 ```sql
