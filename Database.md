@@ -96,6 +96,31 @@ timestamp bought_at
 }
 ```
 
+## Data querys
+Gebe alle Nutzer und ihre informationen zurück. (TODO passwörter verschlüsseln.)
+```sql
+SELECT * FROM webshop.users;
+```
+Gebe alle nutzer und ihre rollen aus
+```sql
+SELECT u.id, u.name, u.email, roles.rolename 
+    FROM webshop.users as u 
+  JOIN webshop.user_has_role ON u.id = webshop.user_has_role.userId 
+  JOIN webshop.roles ON webshop.user_has_role.roleid = webshop.roles.id;
+```
+Gebe alle wunschlisten eines Nutzers zurück und seine jeweilige rolle. ({userId} ersetzen)
+SELECT 
+	u.id as userId, 
+	u.name as username, 
+	w.id as wishlistId, 
+	w.name as wishlistname, 
+	w.description, r.rolename as role 
+FROM webshop.user_wishlist_relation as wr 
+	JOIN webshop.users as u ON u.id = wr.userId
+	JOIN webshop.wishlists as w ON w.id = wr.wishlistId
+	JOIN webshop.wishlistroles as r ON r.id = wr.wishlistroleid 
+WHERE userId = {userId};
+
 ## ⚙️ Configuration
 
 In Docker Compose we use the `postgres:16` image and the following enironment:
