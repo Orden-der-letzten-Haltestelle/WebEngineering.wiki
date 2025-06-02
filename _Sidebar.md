@@ -3,6 +3,6 @@
 * [Database](Database)
     * [Struktur](Struktur)
     * [pgAdmin](pgAdmin)
-    * [Beispiel querys](Beispiel Querys)
-    * [NodeJs Implementation](NodeJs Implementation)
+    * [Beispiel-querys](Beispiel-Querys)
+    * [NodeJs-Implementation](NodeJs-Implementation)
 * [Endpoints](Endpoints)
