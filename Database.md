@@ -127,7 +127,7 @@ FROM webshop.user_wishlist_relation as wr
 WHERE userId = {userId};
 ```
 
-Gebe alle Produkte in einer wunschliste zurück
+Gebe alle Produkte in einer wunschliste zurück (wishlistId einfügen)
 ```sql
 SELECT 
 	p.id as productID,
@@ -139,7 +139,21 @@ SELECT
 	wr.addedat
 FROM webshop.wishlistitems as wr 
 	JOIN webshop.products as p ON p.id = wr.productId
-WHERE wr.wishlistId = 1;
+WHERE wr.wishlistId = {wishlistId};
+```
+
+Gebe alle Items zurück, die sich im Einkaufswagen des nutzers befinden (userID einfügen)
+```sql
+SELECT 
+	p.id as productId,
+	p.name,
+	p.description,
+	p.price,
+	c.amount as "Added amount",
+	c.addedat	
+FROM webshop.cartitems as c
+	JOIN webshop.products as p ON p.id = c.productId
+WHERE c.userId = {userId} AND c.bought = false;
 ```
 
 ## ⚙️ Configuration
