@@ -127,6 +127,21 @@ FROM webshop.user_wishlist_relation as wr
 WHERE userId = {userId};
 ```
 
+Gebe alle Produkte in einer wunschliste zurück
+```sql
+SELECT 
+	p.id as productID,
+	p.name,
+	p.description,
+	p.price,
+	p.amount as "available Amount",
+	wr.amount as "added Amount",
+	wr.addedat
+FROM webshop.wishlistitems as wr 
+	JOIN webshop.products as p ON p.id = wr.productId
+WHERE wr.wishlistId = 1;
+```
+
 ## ⚙️ Configuration
 
 In Docker Compose we use the `postgres:16` image and the following enironment:
