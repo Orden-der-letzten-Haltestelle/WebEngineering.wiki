@@ -8,8 +8,7 @@ Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide
 
 | Action | Endpoint                                 | Role  | Payload    | Description                                |
 | ------ | ---------------------------------------- | ----- | ---------- | ------------------------------------------ |
-| GET    | `/api/product`                           | user  |            | All products                               |
-| GET    | `/api/product?name={name}&minPrice={x}&maxPrice={y}` | user  |            | All products in Price Range and including the name               |
+| GET    | `/api/products?name={name}&minPrice={x}&maxPrice={y}` | user  |            | All products in Price Range and including the name             |
 | GET    | `/api/product/:productId`                       | user  |            | Single product                             |
 | POST   | `/api/product`                           | admin | 📝 Product  | Create a product (name, description, amount, price)                          |
 | PUT    | `/api/product/:productId`                       | admin | 📝 Product  | Update a product (name, description, amount, price)                    |
