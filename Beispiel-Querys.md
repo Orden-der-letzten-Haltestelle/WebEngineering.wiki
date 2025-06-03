@@ -12,7 +12,7 @@ FROM webshop.users as u
         JOIN webshop.roles as r ON ur.roleid = r.id;
 ```
 ### Alle Wunschlisten eines Nutzers und seine jeweiligen rollen
-Gebe alle wunschlisten eines Nutzers zurück und seine jeweilige rolle. ({userId} ersetzen)
+```sql
 SELECT 
         u.id, 
         u.name, 
