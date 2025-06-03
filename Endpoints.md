@@ -19,7 +19,7 @@ Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide
 | PUT    | `/api/cart/product/:cartItemId?amount={amount}`                  | user  | 📝 | Change amount of product in your cart                   |
 | DELETE | `/api/cart/product/:cartItemId`                  | user  | ❌          | Remove product from Cart                   |
 | POST   | `/api/cart/buy`                          | user  | 🖱️  | Moves products of Cart into Order          |
-| GET    | `/api/order`                             | user  |            | Shows all ordered products                 |
+| GET    | `/api/cart/orders`                             | user  |            | Shows all ordered products                 |
 | GET    | `/api/wishlist`                          | read  |            | All your Wishlists                         |
 | GET    | `/api/wishlist/:wishlistId`                      | read  |            | Single Wishlist (with all items in it)                           |
 | POST   | `/api/wishlist`                          | owner | 📝 Wishlist | Create a Wishlist                          |
