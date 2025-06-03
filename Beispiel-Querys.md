@@ -1,14 +1,5 @@
 ## Data querys
-Gebe alle Nutzer und ihre informationen zurück. (TODO passwörter verschlüsseln.)
-```sql
-SELECT * FROM webshop.users;
-```
-### Alle Nutzer und ihre Rollen
-```sql
-Gebe alle Nutzer und ihre informationen zurück. (TODO passwörter verschlüsseln.)
-```sql
-SELECT * FROM webshop.users;
-```
+
 ### Alle Nutzer und ihre Rollen
 ```sql
 SELECT 
