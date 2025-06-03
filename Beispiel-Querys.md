@@ -3,7 +3,13 @@ Gebe alle Nutzer und ihre informationen zurück. (TODO passwörter verschlüssel
 ```sql
 SELECT * FROM webshop.users;
 ```
-Gebe alle nutzer und ihre rollen aus
+### Alle Nutzer und ihre Rollen
+```sql
+Gebe alle Nutzer und ihre informationen zurück. (TODO passwörter verschlüsseln.)
+```sql
+SELECT * FROM webshop.users;
+```
+### Alle Nutzer und ihre Rollen
 ```sql
 SELECT 
         u.id, 
@@ -14,7 +20,18 @@ FROM webshop.users as u
         JOIN webshop.user_has_role as ur ON u.id = ur.userId 
         JOIN webshop.roles as r ON ur.roleid = r.id;
 ```
+### Alle Wunschlisten eines Nutzers und seine jeweiligen rollen
 Gebe alle wunschlisten eines Nutzers zurück und seine jeweilige rolle. ({userId} ersetzen)
+SELECT 
+        u.id, 
+        u.name, 
+        u.email, 
+        r.rolename 
+FROM webshop.users as u 
+        JOIN webshop.user_has_role as ur ON u.id = ur.userId 
+        JOIN webshop.roles as r ON ur.roleid = r.id;
+```
+### Alle Wunschlisten eines Nutzers und seine jeweiligen rollen
 ```sql
 SELECT 
 	u.id as userId, 
@@ -28,8 +45,7 @@ FROM webshop.user_wishlist_relation as wr
 	JOIN webshop.wishlistroles as r ON r.id = wr.wishlistroleid 
 WHERE userId = {userId};
 ```
-
-Gebe alle Produkte in einer wunschliste zurück (wishlistId einfügen)
+### Alle Produkte innerhalb einer Wunschliste
 ```sql
 SELECT 
 	p.id as productID,
@@ -43,8 +59,7 @@ FROM webshop.wishlistitems as wr
 	JOIN webshop.products as p ON p.id = wr.productId
 WHERE wr.wishlistId = {wishlistId};
 ```
-
-Gebe alle Items zurück, die sich im Einkaufswagen des nutzers befinden (userID einfügen)
+### Alle Items im Einkaufswagen eines Nutzers
 ```sql
 SELECT 
 	p.id as productId,
@@ -58,7 +73,7 @@ FROM webshop.cartitems as c
 WHERE c.userId = {userId} AND c.bought = false;
 ```
 
-Gebe alle Items zurück, die der nutzer bereits erworben hat. (userId einfügen)
+### Alle Items, die ein Nutzer erworben hat **(Order History)**.
 ```sql
 SELECT 
 	p.id as productId,
