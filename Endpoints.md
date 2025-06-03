@@ -2,6 +2,8 @@
 
 We have two different kinds of Roles. We have the webshop roles `admin` and `user` and also custome roles for wishlists: `owner`, `write` and `read`.
 
+Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide/routing.html)
+
 ## 📋 Needed Endpoints
 
 | Action | Endpoint                                 | Role  | Payload    | Description                                |
