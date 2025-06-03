@@ -18,6 +18,6 @@ const { Pool } = require('pg');
 const pool = new Pool({host: ,user: ,password: , database: });
 
 // Example Query
-const result = await pool.query('SELECT * FROM products');
+const result = await pool.query('SELECT * FROM webshop.products');
 const data = JSON.stringify(result.rows);
 ```
