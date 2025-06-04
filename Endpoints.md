@@ -37,7 +37,7 @@ Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide
 | POST   | `/api/auth/logout`                       | user  | 🖱️          | Logout of current user (einfach token löschen im frontend)                    |
 | PUT    | `/api/auth/verify?token={...}`           | user  |            | verification with email                   |
 | GET    | `/api/user`                              | user  |            | Returns your User                          |
-| GET    | `/api/user/admin`                        | admin |            | Returns all Users                          |
+| GET    | `/api/users?name={...}`                        | user |            | Returns all Users gefiltert nach name                         |
 | GET    | `/api/user/:userId`                          | admin |            | Returns a single User                      |
 | PUT    | `/api/user/:userId/bann`                     | admin | 🖱️          | Banns the User                             |
 | PUT    | `/api/user/:userId/unbann`                   | admin | 🖱️          | Unbanns the User                           |
