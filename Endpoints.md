@@ -38,7 +38,7 @@ Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide
 | PUT    | `/api/auth/verify?token={...}`           | user  |            | verification with email                   |
 | GET    | `/api/user`                              | user  |            | Returns your User                          |
 | GET    | `/api/users?name={...}`                        | user |            | Returns all Users gefiltert nach name                         |
-| GET    | `/api/user/:userId`                          | admin |            | Returns a single User                      |
+| GET    | `/api/user/:userId`                          | user|            | Returns a single User                      |
 | PUT    | `/api/user/:userId/bann`                     | admin | 🖱️          | Banns the User                             |
 | PUT    | `/api/user/:userId/unbann`                   | admin | 🖱️          | Unbanns the User                           |
 | PUT    | `/api/user/:userId/role`                     | admin | 📝 Role     | Change the Role of the User                |
