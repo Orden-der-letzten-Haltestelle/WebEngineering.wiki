@@ -30,7 +30,6 @@ Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide
 | POST   | `/api/wishlist/:wishlistId/permission`               | owner | 📝 WishlistMemeber     | Add a user to a selected Wishlist Payload hat userId und rollen des jeweiligen nutzers          |
 | PUT    | `/api/wishlist/permission/:userWishlistRelationId`           | owner | 📝 Role     | Change role of a user                      |
 | DELETE | `/api/wishlist/permission/:userWishlistRelationId`           | owner | ❌          | Delete user from wishlist                  |
-| GET    | `/api/auth/jwt`                          |       |            | Returns the role and userId extracted from the session token          |
 | POST   | `/api/auth/register`                     |       | 📝 User     | Register a user                            |
 | POST   | `/api/auth/login`                        | user  | 📝 User     | Login of user                              |
 | POST   | `/api/auth/login?email={email}`          | user  | 📝 Email    | Login with only Email and a Link to verify |
