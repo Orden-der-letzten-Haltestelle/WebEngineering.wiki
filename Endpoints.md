@@ -27,7 +27,7 @@ Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide
 | POST   | `/api/wishlist/:wishlistId/item?productId={...} `                 | write | 🖱️ | Add a product to a Wishlist (amount = 1)   |
 | PUT    | `/api/wishlist/item/:wishlistItemId?amount={amount}`                 | write | 📝 | Change amount of product                   |
 | DELETE | `/api/wishlist/item/:wishlistItemId`                 | write | ❌          | Remove product from Wishlist               |
-| POST   | `/api/wishlist/:wishlistId/permission`               | owner | 📝 User     | Add a user to a selected Wishlist          |
+| POST   | `/api/wishlist/:wishlistId/permission`               | owner | 📝 WishlistMemeber     | Add a user to a selected Wishlist Payload hat userId und rollen des jeweiligen nutzers          |
 | PUT    | `/api/wishlist/permission/:userWishlistRelationId`           | owner | 📝 Role     | Change role of a user                      |
 | DELETE | `/api/wishlist/permission/:userWishlistRelationId`           | owner | ❌          | Delete user from wishlist                  |
 | GET    | `/api/auth/jwt`                          |       |            | Returns the role and userId extracted from the session token          |
