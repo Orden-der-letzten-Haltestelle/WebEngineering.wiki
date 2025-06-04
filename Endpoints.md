@@ -35,7 +35,7 @@ Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide
 | POST   | `/api/auth/login?email={email}`          | user  | 📝 Email    | Login with only Email and a Link to verify |
 | GET    | `/api/auth/renew`                        | user  |             | Erneuert den JWT token
 | POST   | `/api/auth/logout`                       | user  | 🖱️          | Logout of current user (einfach token löschen im frontend)                    |
-| GET    | `/api/auth/verify?token={...}`           | user  |            | verification with email                   |
+| PUT    | `/api/auth/verify?token={...}`           | user  |            | verification with email                   |
 | GET    | `/api/user`                              | user  |            | Returns your User                          |
 | GET    | `/api/user/admin`                        | admin |            | Returns all Users                          |
 | GET    | `/api/user/:userId`                          | admin |            | Returns a single User                      |
