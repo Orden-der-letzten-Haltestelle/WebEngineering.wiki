@@ -11,17 +11,7 @@ FROM webshop.users as u
         JOIN webshop.user_has_role as ur ON u.id = ur.userId 
         JOIN webshop.roles as r ON ur.roleid = r.id;
 ```
-### Alle Wunschlisten eines Nutzers und seine jeweiligen rollen
-```sql
-SELECT 
-        u.id, 
-        u.name, 
-        u.email, 
-        r.rolename 
-FROM webshop.users as u 
-        JOIN webshop.user_has_role as ur ON u.id = ur.userId 
-        JOIN webshop.roles as r ON ur.roleid = r.id;
-```
+
 ### Alle Wunschlisten eines Nutzers und seine jeweiligen rollen
 ```sql
 SELECT 
