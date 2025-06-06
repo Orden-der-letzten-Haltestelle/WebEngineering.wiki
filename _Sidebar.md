@@ -5,4 +5,4 @@
     * [NodeJs-Implementation](NodeJs-Implementation)
     * [pgAdmin](pgAdmin)
 * [Endpoints](Endpoints)
-    * [productService](Product Service)
+    * [Product Service](Product Service)
