@@ -15,6 +15,7 @@ POST /api/auth/login
 ```
 
 ## Response
+### 200
 Returns user Information and the jwt Token
 ```json
 {
@@ -33,6 +34,15 @@ Returns user Information and the jwt Token
     }
 }
 ```
+### 401
+* Invalid email or password
+
+### 404
+* User with given email doesn't exist
+
+### 500
+* Server Error
+* Database not reachable
 
 # Register
 Dieser endpunkt erstellt einen neuen Nutzer
