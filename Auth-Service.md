@@ -1,0 +1,44 @@
+# Register
+Dieser Endpunkt erstellt einen neuen Nutzer
+
+## Endpunkt
+```
+POST /api/auth/register
+```
+## Payload
+```
+{
+    "username": "admin",
+    "email": "admin@letzteHaltestelle.de",
+    "password": "admin"
+}
+```
+
+## Responses
+### 201
+User was Created Successfully, you will get back the user and the session token.
+```json
+{
+    "user": {
+        "id": 1,
+        "name": "admin",
+        "email": "admin@letzteHaltestelle.de",
+        "roles": [
+            "user"
+        ]
+    },
+    "jwt": {
+        "token": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzYsInJvbGVzIjpbInVzZXIiXSwiaWF0IjoxNzQ5MzI5MzYxLCJleHAiOjE3NDkzMzI5NjF9.Q1aUFut-JWnfkXuB6U2LlOT8Oc211bO4D6YDVJpWue4",
+        "epiresAt": 1749332961640
+    }
+}
+```
+
+## 400
+* Given Email isn't correct 
+* Given Email is already taken
+* Password doesn't fit requirements
+
+## 500
+* Server error
+* Database wasn't reachable
