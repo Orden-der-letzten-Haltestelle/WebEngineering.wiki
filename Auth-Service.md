@@ -1,11 +1,9 @@
 # Login
 Dieser Endpunkt ermöglicht es, dass sich ein Nutzer einloggen kann.
-
 ## Endpoint
 ```
 POST /api/auth/login
 ```
-
 ## Request
 ```json
 {
@@ -13,7 +11,6 @@ POST /api/auth/login
     "password": "admin"
 }
 ```
-
 ## Response
 ### 200
 Returns user Information and the jwt Token
@@ -36,17 +33,15 @@ Returns user Information and the jwt Token
 ```
 ### 401
 * Invalid email or password
-
 ### 404
 * User with given email doesn't exist
-
 ### 500
 * Server Error
 * Database not reachable
 
+
 # Register
 Dieser endpunkt erstellt einen neuen Nutzer
-
 ## Endpoint
 ```
 POST /api/auth/register
@@ -59,7 +54,6 @@ POST /api/auth/register
     "password": "admin"
 }
 ```
-
 ## Responses
 ### 201
 User was Created Successfully, you will get back the user and the session token.
@@ -79,12 +73,10 @@ User was Created Successfully, you will get back the user and the session token.
     }
 }
 ```
-
-## 400
+### 400
 * Given Email isn't correct 
 * Given Email is already taken
 * Password doesn't fit requirements
-
-## 500
+### 500
 * Server error
 * Database wasn't reachable
