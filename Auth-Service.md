@@ -1,12 +1,48 @@
-# Register
-Dieser Endpunkt erstellt einen neuen Nutzer
+# Login
+Dieser Endpunkt ermöglicht es, dass sich ein Nutzer einloggen kann.
 
-## Endpunkt
+## Endpoint
+```
+POST /api/auth/login
+```
+
+## Request
+```json
+{
+    "email": "admin@letzteHaltestelle.de",
+    "password": "admin"
+}
+```
+
+## Response
+Returns user Information and the jwt Token
+```json
+{
+    "user": {
+        "id": 1,
+        "name": "admin",
+        "email": "admin@letzteHaltestelle.de",
+        "roles": [
+            "user",
+            "admin"
+        ]
+    },
+    "jwt": {
+        "token": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzYsInJvbGVzIjpbInVzZXIiXSwiaWF0IjoxNzQ5MzI5MzYxLCJleHAiOjE3NDkzMzI5NjF9.Q1aUFut-JWnfkXuB6U2LlOT8Oc211bO4D6YDVJpWue4",
+        "epiresAt": 1749332961640
+    }
+}
+```
+
+# Register
+Dieser endpunkt erstellt einen neuen Nutzer
+
+## Endpoint
 ```
 POST /api/auth/register
 ```
-## Payload
-```
+## Request
+```json
 {
     "username": "admin",
     "email": "admin@letzteHaltestelle.de",
