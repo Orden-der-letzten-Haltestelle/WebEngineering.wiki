@@ -7,3 +7,5 @@
     * [Development](Development)
     * [Endpoints](Endpoints)
         * [Product-Service](Product-Service)
+        * [Auth-Service](Auth-Service)
+
