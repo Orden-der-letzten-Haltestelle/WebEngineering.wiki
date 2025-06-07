@@ -5,6 +5,7 @@
     * [pgAdmin](pgAdmin)
 * [Backend](Backend)
     * [Development](Development)
+        * [Create-a-new-endpoint](Create-a-new-endpoint)
     * [Endpoints](Endpoints)
         * [Product-Service](Product-Service)
         * [Auth-Service](Auth-Service)
