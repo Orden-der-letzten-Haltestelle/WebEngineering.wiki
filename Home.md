@@ -1,3 +1,5 @@
+# Nicht akutell, bitte mit README abgleichen!!!
+
 # 🛒 Webshop
 DHBW Projekt for Web Engineering
 
