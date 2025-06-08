@@ -1,2 +1,2 @@
 # Klassendiagramm (Objekt Struktur)
-![klassendiagram](https://github.com/user-attachments/assets/a43a5b06-7809-44d0-b431-22ae8caca6fb)
+![klassendiagram](https://github.com/user-attachments/assets/3f253bdc-2e3e-479b-8416-47bd0e2fd801)
