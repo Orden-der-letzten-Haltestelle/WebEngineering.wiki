@@ -8,14 +8,20 @@ app.use("/api/auth", AuthRouter)
  
 Bsp.:
 ```javascript
+import AuthController from "../controllers/auth.controller.js"
+
 router.post("/register", AuthController.register)
 ```
 
 ## Secure Endpoint
-Sollte der Endpunkt nur durch nutzer mit der rolle user zugreifbar sein, kann die Methode verifyJWTToken aus dem authController vorab aufgerufen werden. 
-Diese überprüft dann, ob ein valider jwt token in der anfrage vorhanden ist und speichert die user informationen sowie seine rollen in der anfrage ab, diese können dann genutzt werden, um nur nutzer mit der Rolle 'user' zuzulassen.
+Sollte überprüft werden, ob ein JWT token vorhanden ist, kann die funktion aufgerufen werden. Diese überprüft den JWT token und extrahiert die informationen und speichert sie in req.user
+Desweiteren kann dieser function ein optionaler parameter 'requiredRole' übergeben werden. Durch welchen nur Nutzer zugelassen werden, die die jeweilige rolle haben.
+
 ```javascript
-router.get("/protected", AuthController.verifyJWTtoken, (req, res) => {
+import Roles from "../objects/user/Roles.js"
+import AuthController from "../controllers/auth.controller.js"
+
+router.get("/protected", AuthController.verifyJWTtoken(Roles.user), (req, res) => {
     res.send(
         `You have been granted access; userId: ${req.user.id}, roles: ${req.user.roles}`
     )
@@ -26,6 +32,8 @@ router.get("/protected", AuthController.verifyJWTtoken, (req, res) => {
 Im Router wird eine Funktion definiert/aufgerufen. Diese sollte in der Datei `app/backend/src/controllers/*.controllers.js` definiert sein.
 Hier werden parameter aus der anfrage extrahiert und die antwort zurück an den client aufgebaut und abgeschickt.
 ```javascript
+import AuthService from "../services/auth.service.js"
+
 async function listProducts(req, res) {
     try {
         const products = await ProductService.getAllProducts()
@@ -45,6 +53,9 @@ async function listProducts(req, res) {
 # Service 
 Im Service sollte die Logik sein, wie bspw. kontrollieren, ob die angegebenen parameter den anforderungen entsprechen.
 ```javascript
+import AuthValidator from "../validator/validator.auth.js"
+import AuthModel from "../models/auth.model.js"
+
 /**
  * Create a User in the DB, hashes the password and sends out an Email
  * @param {string} username
@@ -77,6 +88,8 @@ async function createUser(username, password, email) {
 # validator 
 Hier sollten Überprüfungen definiert sein, wie z.B. ob ein password die richtige länge hat.
 ```javascript
+import authModel from "../models/auth.model.js"
+
 /**
  * Validate, that the password fit the requirements, throws error when not
  * @param {string} password
