@@ -2,7 +2,7 @@
 Definiere den endpunkt in der datei `app/backend/src/routes/*.routes.js`
 Als pfad muss nur der teil des pfads innerhalb des services angegeben werden, da in der index.js die anfrage bereits dem richtigen service zugeordnet wird.
 index.js:
-```json
+```javascript
 app.use("/api/auth", AuthRouter)
 ```
  
