@@ -3,6 +3,8 @@
     * [Beispiel-querys](Beispiel-Querys)
     * [NodeJs-Implementation](NodeJs-Implementation)
     * [pgAdmin](pgAdmin)
+* [Frontend](Frontend)
+    * [Components](Components)
 * [Backend](Backend)
     * [Create-a-new-endpoint](Create-a-new-endpoint)
     * [Endpoints](Endpoints)
