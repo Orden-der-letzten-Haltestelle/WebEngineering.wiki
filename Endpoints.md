@@ -24,6 +24,7 @@ Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide
 | GET    | `/api/wishlist/:wishlistId`                      | read  |            | Single Wishlist (with all items in it)                           |
 | POST   | `/api/wishlist`                          | owner | 📝 Wishlist | Create a Wishlist                          |
 | PUT    | `/api/wishlist/:wishlistId`                      | write | 📝 Wishlist | Update Wishlist (name, desc.)              |
+| DELETE | `/api/wishlist/:wishlistId` | owner | | Löscht eine Wunschliste
 | POST   | `/api/wishlist/:wishlistId/item?productId={...} `                 | write | 🖱️ | Add a product to a Wishlist (amount = 1)   |
 | PUT    | `/api/wishlist/item/:wishlistItemId?amount={amount}`                 | write | 📝 | Change amount of product                   |
 | DELETE | `/api/wishlist/item/:wishlistItemId`                 | write | ❌          | Remove product from Wishlist               |
