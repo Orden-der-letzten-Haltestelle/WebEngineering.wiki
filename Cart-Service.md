@@ -1,5 +1,11 @@
 # Contents
 - [GetCart](GetCart) 
+- [GetOrderHistory](GetOrderHistory)
+- [BuyCart](BuyCart)
+- [AddProductToCart](AddProductToCart)
+- [UpdateAmount](UpdateAmount)
+- [DeleteCartItem](DeleteCartItem)
+- [DeleteCart](DeleteCart)
 
 # Info 
 All Request require a header with a bearer token 
@@ -299,7 +305,7 @@ PUT /api/cart/item/:cartItemId?amount={amount}
 - 403 (CartItem isn't owned by user)
 - 500 (server error)
 
-# Delete CartItem
+# DeleteCartItem
 This Endpoint will delete one CartItem of the users Cart.
 
 ## Endpoint
