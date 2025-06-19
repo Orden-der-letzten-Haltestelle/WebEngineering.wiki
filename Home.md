@@ -11,6 +11,37 @@ You will also need to have [Node.js](https://nodejs.org/en) installed.
 
 ## 💻 Local Development
 
+That you can start the application, you need to be in `\app`
+
+### install
+
+```
+cd .\app
+npm install
+```
+### Start dev Server
+`npm run dev`
+Note: That the application can work probably, you need to have access to the database. So you make sure that the database is setup right (you can just start the docker container and close the app container)
+The dev server applies all changes directly, you don't need to restart the server when you change a file.
+
+To be able to connect to the database through the application, you need to set environment variables:
+```
+DB_HOST=localhost
+DB_USER=postgres
+DB_PASSWORD=postgres
+DB_NAME=webshop
+```
+
+### run unittests
+
+```
+cd .\app
+npm test
+```
+
+## Start Docker Containers
+To update the Docker image and containers run:
+
 To update the Docker image and containers run:
 
 ```bash
