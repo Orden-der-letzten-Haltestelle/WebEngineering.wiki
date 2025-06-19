@@ -50,9 +50,10 @@ This will:
 ```
 
 ## 📚 Tech Stack
-| Link                                     | Description            |
-| ---------------------------------------- | ---------------------- |
-| [Node.js](https://nodejs.org/en)         | Runtime Environment    |
-| [express](https://expressjs.com/)        | Web Framework          |
-| [PostgrSQL](https://www.postgresql.org/) | Database               |
-| [Docker](https://www.docker.com/)        | Container & Image Tool |
+| Link                                       | Description            |
+| ------------------------------------------ | ---------------------- |
+| [Node.js](https://nodejs.org/en)           | Runtime Environment    |
+| [jest](https://www.npmjs.com/package/jest) | Testing Framwork       |
+| [express](https://expressjs.com/)          | Web Framework          |
+| [PostgrSQL](https://www.postgresql.org/)   | Database               |
+| [Docker](https://www.docker.com/)          | Container & Image Tool |
