@@ -42,8 +42,6 @@ npm test
 ## Start Docker Containers
 To update the Docker image and containers run:
 
-To update the Docker image and containers run:
-
 ```bash
 ./start.bat     #windows
 ```
