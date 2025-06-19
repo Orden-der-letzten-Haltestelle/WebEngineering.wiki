@@ -15,9 +15,9 @@ Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide
 | DELETE | `/api/product/:productId`                       | admin | ❌          | Delete a product                           |
 | GET    | `/api/cart`                              | user  |            | All products in own Cart                   |
 | DELETE | `/api/cart`                              | user  | ❌          | Delete all products of Cart                |
-| POST   | `/api/cart/product/:productId`                      | user  | 🖱️ | Add product to Cart (amount = 1)           |
-| PUT    | `/api/cart/product/:cartItemId?amount={amount}`                  | user  | 📝 | Change amount of product in your cart                   |
-| DELETE | `/api/cart/product/:cartItemId`                  | user  | ❌          | Remove product from Cart                   |
+| POST   | `/api/cart/product/:productId?amount={amount}`                      | user  | 🖱️ | Add product to Cart Amount is optional will be set on 1 if not given.|
+| PUT    | `/api/cart/item/:cartItemId?amount={amount}`                  | user  | 📝 | Change amount of product in your cart                   |
+| DELETE | `/api/cart/item/:cartItemId`                  | user  | ❌          | Remove product from Cart                   |
 | POST   | `/api/cart/buy`                          | user  | 🖱️  | Moves products of Cart into Order          |
 | GET    | `/api/cart/orders`                             | user  |            | Shows all ordered products                 |
 | GET    | `/api/wishlist`                          | read  |            | All your Wishlists                         |
