@@ -29,15 +29,24 @@ This will:
 ### 📁 Project Structure
 
 ```bash
-├── app/                    # Node.js server
-│   ├── /frontend           # Static HTML, CSS & JS
-│   ├── Dockerfile          # Container Configuration of backed
-│   ├── index.js              
-│   └── package.json        
-├── db/                     
-│   └── init.sql            # Initial DB
-├── docker-compose.yml      # Container Configuration
-└── start.bat               # Startup Script
+├── app/                        # Node.js server
+│   ├── /backend
+│   │   ├── /src
+│   │   │   ├── /controllers    # All Funktion that define the endpoint and handles errors
+│   │   │   ├── /models         # DataAccess (Everything that access the Database)
+│   │   │   ├── /objects        # All objects
+│   │   │   ├── /routes         # Defining the Endpoints and routing them to the function
+│   │   │   └── /services       # Business logic
+│   │   └── /tests              # All testcases
+│   ├── /config
+│   ├── /frontend               # Static HTML, CSS & JS
+│   ├── Dockerfile              # Container Configuration of backed
+│   ├── index.js
+│   └── package.json
+├── db/
+│   └── init.sql                # Initial DB
+├── docker-compose.yml          # Container Configuration
+└── start.bat                   # Startup Script
 ```
 
 ## 📚 Tech Stack
