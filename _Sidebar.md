@@ -10,4 +10,5 @@
     * [Endpoints](Endpoints)
         * [Product-Service](Product-Service)
         * [Auth-Service](Auth-Service)
+        * [Cart-Service](Cart-Service)
 
