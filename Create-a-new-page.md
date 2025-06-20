@@ -33,6 +33,7 @@ Beispiel (`ContactPage.ejs`):
 <div id="contactPage-content">
     <h1><%= title %></h1>
     <p><%= message %></p>
+    <img src="http://localhost:3000/img/BeispielImg.png"/>
 </div>
 ```
 
