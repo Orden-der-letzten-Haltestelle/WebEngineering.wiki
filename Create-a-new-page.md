@@ -1,3 +1,4 @@
+
 # 📄 Neue Seite erstellen – Frontendstruktur
 
 Dieses Projekt verwendet Express mit EJS als Template-Engine. Seiten bestehen aus modularen Templates, einem zugehörigen PageLoader und optionalem CSS.
@@ -12,7 +13,7 @@ Jede Seite besteht aus:
 - `PageName.js` – Lädt Daten, die an das Template übergeben werden
 - `PageName.css` – (Optional) CSS-Datei für diese Seite
 
-Optional können Komponenten aus dem `components/`-Verzeichnis eingebunden werden (z. B. Buttons, Cards etc.).
+Optional können Komponenten aus dem `components/`-Verzeichnis eingebunden werden (z. Bsp. Buttons, Cards etc.).
 
 ---
 
