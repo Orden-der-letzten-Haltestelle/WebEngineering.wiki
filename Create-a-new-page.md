@@ -1,7 +1,6 @@
+# 📄 Neue Seite erstellen – Frontendstruktur (ohne ejs-Bibliothek)
 
-# 📄 Neue Seite erstellen – Frontendstruktur
-
-Dieses Projekt verwendet ein komponentenbasiertes und modulares Seiten-Rendering mit EJS. Neue Seiten bestehen aus Templates, einem Stylesheet und einer zugehörigen Datenladefunktion (PageLoader).
+Dieses Projekt verwendet Express mit EJS als Template-Engine **ohne** manuelle Nutzung der `ejs`-Bibliothek. Seiten bestehen aus modularen Templates, einem zugehörigen PageLoader und optionalem CSS.
 
 ---
 
@@ -11,9 +10,9 @@ Jede Seite besteht aus:
 
 - `PageName.ejs` – Das Template der Seite
 - `PageName.js` – Lädt Daten, die an das Template übergeben werden
-- `PageName.css` – (Optional) Spezifisches CSS für die Seite
+- `PageName.css` – (Optional) CSS-Datei für diese Seite
 
-Optional können Komponenten aus dem `components/`-Ordner eingebunden werden (z. B. Buttons, Cards etc.).
+Optional können Komponenten aus dem `components/`-Verzeichnis eingebunden werden (z. B. Buttons, Cards etc.).
 
 ---
 
@@ -57,20 +56,17 @@ export default async function ContactPageLoader(req, res) {
 }
 ```
 
-Diese Funktion kann später auch Datenbankaufrufe, Sessiondaten etc. enthalten.
-
 ---
 
-### 3. `PageName.css`
+### 3. `PageName.css` (optional)
 
-Lege ein .css im selben Verzeichnis an:
+Speichere optionales Seiten-CSS im selben Verzeichnis:
 
 ```
 frontend/pages/PageName/PageName.css
 ```
-Es ist kein weiteres importieren der .css nötig. Sie wird automatisch importiert.
 
-Beispiel (`ContactPage.css`):
+Beispiel:
 
 ```css
 #contactPage-content {
@@ -79,11 +75,13 @@ Beispiel (`ContactPage.css`):
 }
 ```
 
+Diese Datei wird automatisch per `<link>`-Tag in das Layout eingebunden.
+
 ---
 
 ## 🔁 Route eintragen
 
-In `frontend/index.js` fügst du die Route wie folgt hinzu:
+In `frontend/index.js` fügst du die Route so ein:
 
 ```js
 import ContactPageLoader from "./pages/contact/ContactPage.js"
@@ -103,14 +101,14 @@ router.get("/contact", async (req, res) => {
 
 ## 🧠 Wiederverwendbare Komponenten
 
-Im Ordner `frontend/components/` können kleinere UI-Bestandteile abgelegt werden, z. B.:
+Im Verzeichnis `frontend/components/` können kleinere UI-Komponenten erstellt werden:
 
 ```
 frontend/components/Button.ejs
 frontend/components/ProductCard.ejs
 ```
 
-Du kannst sie in einem Page-Template so einbinden:
+Verwendung in Templates:
 
 ```ejs
 <%- include("../../components/Button", { label: "Jetzt kaufen" }) %>
@@ -120,13 +118,39 @@ Du kannst sie in einem Page-Template so einbinden:
 
 ## 🔧 renderPage() – Seiten-Renderer
 
-Die Funktion `renderPage()` sorgt dafür, dass:
+Die Funktion `renderPage()` übernimmt:
 
-- Das Template der Seite geladen und mit Daten gerendert wird
-- Das Layout (`index.ejs`) verwendet wird
-- Optionales Seiten-CSS eingebunden wird (wenn vorhanden)
+- Übergabe der Page-Daten an das Layout `index.ejs`
+- Dynamisches Einbinden des Seitentemplates via `<%- include(...) %>`
+- Automatisches Setzen des korrekten CSS-Links
 
-**Achte darauf**, dass die Datei `PageName.css` im gleichen Verzeichnis wie `.ejs` liegt und automatisch per `<link>` eingebunden wird.
+Beispielhafte Implementierung:
+
+```js
+function renderPage(res, pagePath, pageData = {}, layoutOptions = {}) {
+    const cssFile = path.basename(pagePath) + ".css"
+
+    res.render("index", {
+        ...layoutOptions,
+        title: pageData.title || "Webshop",
+        cssFile,
+        pageTemplate: pagePath,
+        pageData
+    })
+}
+```
+
+---
+
+## 📄 `index.ejs` Layout-Template
+
+In der Datei `frontend/index.ejs`:
+
+```ejs
+<main>
+    <%- include(pageTemplate, pageData) %>
+</main>
+```
 
 ---
 
@@ -134,16 +158,17 @@ Die Funktion `renderPage()` sorgt dafür, dass:
 
 | Datei           | Zweck                                                  |
 |-----------------|--------------------------------------------------------|
-| `PageName.ejs`  | Das HTML-Template für die Seite                        |
-| `PageName.js`   | Lädt die Daten und gibt ein Objekt zurück              |
-| `PageName.css`  | Optionales CSS nur für diese Seite                     |
-| `components/`   | Wiederverwendbare Unterelemente (UI-Bausteine)         |
-| `renderPage()`  | Rendert Seite + bindet Daten & CSS automatisch ein     |
+| `PageName.ejs`  | HTML-Template der Seite                                |
+| `PageName.js`   | Lädt und übergibt Seitendaten                          |
+| `PageName.css`  | (Optional) CSS nur für diese Seite                     |
+| `components/`   | Wiederverwendbare UI-Elemente                          |
+| `renderPage()`  | Rendert Layout + Seite + bindet Daten & CSS ein        |
 
 ---
 
 ## 📌 Hinweise
 
-- Nutze `excludeNavbar` und `excludeFooter` im Route-Handler, wenn du z. B. bei Login/Register keine Layout-Elemente anzeigen möchtest.
-- Alle Routen sind unter `frontend/index.js` eingetragen.
-- Die globale Layout-Datei ist `frontend/index.ejs`.
+- Nutze `excludeNavbar` / `excludeFooter` bei Login/Register etc.
+- Layout-Datei ist `frontend/index.ejs`
+- Seiten befinden sich in `frontend/pages/`
+- Es wird keine `ejs`-Bibliothek direkt verwendet – nur Express’ `res.render()`
