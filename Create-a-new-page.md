@@ -61,13 +61,14 @@ Diese Funktion kann später auch Datenbankaufrufe, Sessiondaten etc. enthalten.
 
 ---
 
-### 3. (Optional) `PageName.css`
+### 3. `PageName.css`
 
-Wenn die Seite ein eigenes CSS benötigt, lege es im selben Verzeichnis an:
+Lege ein .css im selben Verzeichnis an:
 
 ```
 frontend/pages/PageName/PageName.css
 ```
+Es ist kein weiteres importieren der .css nötig. Sie wird automatisch importiert.
 
 Beispiel (`ContactPage.css`):
 
