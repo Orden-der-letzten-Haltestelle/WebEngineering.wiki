@@ -4,6 +4,7 @@
     * [NodeJs-Implementation](NodeJs-Implementation)
     * [pgAdmin](pgAdmin)
 * [Frontend](Frontend)
+    * [Create-a-new-page](Create-a-new-page)
     * [Components](Components)
 * [Backend](Backend)
     * [Create-a-new-endpoint](Create-a-new-endpoint)
