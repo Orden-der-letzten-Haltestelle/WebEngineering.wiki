@@ -117,6 +117,29 @@ Verwendung in Templates:
 
 ---
 
+
+### WICHTIG: CSS automatisch laden über den PageLoader
+Damit die CSS-Datei der verwendeten Komponente automatisch in die Seite eingebunden wird, musst du im jeweiligen PageLoader-Modul die Komponente(n) im components-Array angeben.
+
+```javascript
+export default async function WishlistPageLoader(req, res) {
+    return {
+        title: "WishlistPage",
+        beispielComponents: [
+            { title: "1. Element", text: "Das ist der Text des ersten Elements" },
+            { title: "2. Element", text: "Das ist der Text des zweiten Elements" },
+            { title: "3. Element", text: "Das ist der Text des dritten Elements" },
+            { title: "4. Element", text: "Das ist der Text des vierten Elements" },
+        ],
+        components: ["BeispielComponent"], // Wichtig: CSS wird so automatisch eingebunden
+    }
+}
+```
+Das System bindet dann automatisch für jede Komponente die CSS-Datei /components/<ComponentName>/<ComponentName>.css ein.
+
+
+
+Beispiel (WishlistPageLoader):
 ## 🔧 renderPage() – Seiten-Renderer
 
 Die Funktion `renderPage()` übernimmt:
