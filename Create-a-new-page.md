@@ -1,7 +1,7 @@
 
 # 📄 Neue Seite erstellen – Frontendstruktur
 
-Dieses Projekt verwendet ein komponentenbasiertes und modulares Seiten-Rendering mit EJS. Neue Seiten bestehen aus Templates, einem optionalen Stylesheet und einer zugehörigen Datenladefunktion (PageLoader).
+Dieses Projekt verwendet ein komponentenbasiertes und modulares Seiten-Rendering mit EJS. Neue Seiten bestehen aus Templates, einem Stylesheet und einer zugehörigen Datenladefunktion (PageLoader).
 
 ---
 
