@@ -1,4 +1,4 @@
-# 📄 Neue Seite erstellen – Frontendstruktur (ohne ejs-Bibliothek)
+# 📄 Neue Seite erstellen – Frontendstruktur
 
 Dieses Projekt verwendet Express mit EJS als Template-Engine **ohne** manuelle Nutzung der `ejs`-Bibliothek. Seiten bestehen aus modularen Templates, einem zugehörigen PageLoader und optionalem CSS.
 
