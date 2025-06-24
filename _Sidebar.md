@@ -4,6 +4,7 @@
     * [NodeJs-Implementation](NodeJs-Implementation)
     * [pgAdmin](pgAdmin)
 * [Frontend](Frontend)
+    * [Design](https://www.figma.com/design/JDY6IpYP9ODDSZLWvMKJ4Z/Webengineering-MockUP?node-id=0-1&p=f&t=AITnklbdhvjjiAT5-0)
     * [Create-a-new-page](Create-a-new-page)
     * [Components](Components)
 * [Backend](Backend)
