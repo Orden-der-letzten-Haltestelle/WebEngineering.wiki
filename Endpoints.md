@@ -43,7 +43,7 @@ Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide
 | PUT    | `/api/user/:userId/bann`                     | admin | 🖱️          | Banns the User                             |
 | PUT    | `/api/user/:userId/unbann`                   | admin | 🖱️          | Unbanns the User                           |
 | PUT    | `/api/user/:userId/role`                     | admin | 📝 Role     | Change the Role of the User                |
-| DELETE | `/api/user/delete/`                       | user | ❌          | Delete your own account                           |
+| DELETE | `/api/user/delete`                       | user | ❌          | Delete your own account                           |
 
 Legend
 | Logo | Description           |
