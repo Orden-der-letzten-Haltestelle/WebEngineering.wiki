@@ -1,4 +1,4 @@
-# 📍 Enpoints
+# 📍 Endpoints
 
 We have two different kinds of Roles. We have the webshop roles `admin` and `user` and also custome roles for wishlists: `owner`, `write` and `read`.
 
