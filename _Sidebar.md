@@ -9,6 +9,7 @@
     * [Create-a-new-page](Create-a-new-page)
     * [Components](Components)
 * [Backend](Backend)
+    * [Auth Endpoint](Auth-Endpoint)
     * [Create-a-new-endpoint](Create-a-new-endpoint)
     * [Endpoints](Endpoints)
         * [Product-Service](Product-Service)
