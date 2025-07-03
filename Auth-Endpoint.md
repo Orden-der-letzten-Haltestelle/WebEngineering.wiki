@@ -11,7 +11,7 @@ GET /api/auth/hasAccess
    "userId": "{userId}",
    "resourceId": "{resourceId}",
    "resource": "{resource}",
-   "action" "{action}"
+   "action": "{action}"
 }
 ```
 
