@@ -8,10 +8,10 @@ GET /api/auth/hasAccess
 
 ```json
 {
-   "userId": {userId},
-   "resourceId": {resourceId}
-   "resource": {resource},
-   "action" {action}
+   "userId": "{userId}",
+   "resourceId": "{resourceId}",
+   "resource": "{resource}",
+   "action" "{action}"
 }
 ```
 
