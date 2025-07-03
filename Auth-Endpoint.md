@@ -32,3 +32,24 @@ GET /api/auth/hasAccess
 * POST
 * PUT
 * DELETE
+
+# Products
+## GET
+Always true 
+
+## POST 
+Reuquires Admin 
+
+## PUT 
+Requires Role Admin and resourceId
+
+## DELTE
+Requires Role Admin and resourceId
+
+# Cart Items
+## GET
+When no resourceId given, true (user access his cart)
+When an resourceId given, user needs to be owner of that cartItem
+
+## POST
+required resourceId
