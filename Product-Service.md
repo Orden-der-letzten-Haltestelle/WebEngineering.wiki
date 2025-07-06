@@ -1,13 +1,21 @@
-# Get Products
-Dieser Endpunkt gibt eine liste an Produkten zurück.
+# GET Products
+
+Dieser Endpunkt gibt eine liste an Produkten zurück
+
 ## Endpoint
+
 ```
-GET /api/products
+GET /api/products?name=&minPrice=&maxPrice=
 ```
 
+## Sicherheit
+
+keine einschränkung, auch nicht registrierte Nutzer können diesen Endpunkt nutzen
+
 ## Responses
+
 ### 200
-A successful request returns a list of Products.
+
 ```json
 [
     {
@@ -19,7 +27,9 @@ A successful request returns a list of Products.
     },
     ...
 ]
-```
-### 500
-Server error, try later
 
+```
+
+### 500
+
+Server error, try later
