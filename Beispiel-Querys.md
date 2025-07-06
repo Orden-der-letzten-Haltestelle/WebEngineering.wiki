@@ -88,3 +88,13 @@ INSERT INTO
 VALUES 
 	(1, 2)
 ```
+
+### Löschen eines Items im Einkaufswagen
+
+```sql
+DELETE FROM 
+	webshop.cartitems as c
+WHERE
+	c.id = $1
+RETURNING *
+```
