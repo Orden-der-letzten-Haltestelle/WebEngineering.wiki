@@ -68,3 +68,23 @@ FROM webshop.cartitems as c
 	JOIN webshop.products as p ON p.id = c.productId
 WHERE c.userId = {userId} AND c.bought = true;
 ```
+
+### Erstelle einen Nutzer
+```sql
+INSERT INTO 
+	webshop.users 
+	(name, password, email) 
+VALUES 
+	('moritz', '1345abcd', 'moritz@ordenletztehaltestelle.de') 
+RETURNING id
+```
+
+Zuweisung der Rolle eines Nutzers
+
+```sql
+INSERT INTO 
+	webshop.user_has_role 
+	(userid, roleid) 
+VALUES 
+	(1, 2)
+```
