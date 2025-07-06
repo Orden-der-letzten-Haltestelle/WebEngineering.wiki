@@ -1,3 +1,9 @@
+# Content
+
+- [Login](#login)
+- [Register](#register)
+- [Get Auth User](#get-auth-user)
+
 # Login
 
 Dieser Endpunkt ermöglicht es, dass sich ein Nutzer einloggen kann.
