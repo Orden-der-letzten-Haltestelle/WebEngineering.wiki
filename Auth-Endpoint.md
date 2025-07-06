@@ -43,7 +43,7 @@ Reuquires Admin
 ## PUT 
 Requires Role Admin and resourceId
 
-## DELTE
+## DELETE
 Requires Role Admin and resourceId
 
 # Cart Items
