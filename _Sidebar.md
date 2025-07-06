@@ -11,6 +11,7 @@
 * [Backend](Backend)
     * [Auth Endpoint](Auth-Endpoint)
     * [Create-a-new-endpoint](Create-a-new-endpoint)
+    * [API Documentation (Postman)](https://documenter.getpostman.com/view/19591266/2sB34cohX7)
     * [Endpoints](Endpoints)
         * [Product-Service](Product-Service)
         * [Auth-Service](Auth-Service)
