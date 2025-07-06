@@ -22,7 +22,7 @@ const result = await pool.query('SELECT * FROM webshop.products');
 const data = JSON.stringify(result.rows);
 ```
 
-## Multi Querys
+## 📝 Multi Querys
 
 ```js
 try {
