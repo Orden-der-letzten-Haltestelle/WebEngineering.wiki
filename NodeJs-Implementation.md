@@ -21,3 +21,16 @@ const pool = new Pool({host: ,user: ,password: , database: });
 const result = await pool.query('SELECT * FROM webshop.products');
 const data = JSON.stringify(result.rows);
 ```
+
+## Multi Querys
+
+```js
+try {
+        await pool.query("BEGIN")
+        // Do everything needed to be done in correct order
+        await pool.query("COMMIT")
+} catch (error) {
+        await pool.query("ROLLBACK")
+        throw error
+}
+```
