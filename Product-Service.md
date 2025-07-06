@@ -1,3 +1,11 @@
+# Contents
+
+- [GET Products](#get-products)
+- [GET Single Product](#get-single-product)
+- [POST Product](#post-product)
+- [PUT Product](#put-product)
+- [DELETE Product](#delete-product)
+
 # GET Products
 
 Dieser Endpunkt gibt eine liste an Produkten zurück
