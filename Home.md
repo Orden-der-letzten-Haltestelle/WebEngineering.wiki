@@ -9,7 +9,7 @@ You will also need to have [Node.js](https://nodejs.org/en) installed.
 
 ## 💻 Local Development
 
-That you can start the applikation, you need to be in `/app`
+That you can start the application, you need to be in `/app`
 
 ### start dev database
 
@@ -18,7 +18,7 @@ That you can start the applikation, you need to be in `/app`
 ```
 
 When you start the db like that, all data will be lost, when you delete the container.
-Everytime you execute the `./startDevDB.bat`, the DB will be cleaned and you have a fresh data set based on the data in testdata.sql
+Every time you execute the `./startDevDB.bat`, the DB will be cleaned and you have a fresh data set based on the data in testdata.sql
 
 
 ### install
