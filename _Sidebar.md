@@ -1,5 +1,6 @@
 * [Home](Home)
     * [🔗 Präsentation](https://dhbwstg-my.sharepoint.com/:p:/g/personal/inf24018_lehre_dhbw-stuttgart_de/ER7SWVr9oJ1Hjac_k16Bv0YBgWT8U7Kskmhtcvod8wxf8g?e=KPTZEc)
+    * [Architecture](Architecture)
 * [Database](Database)
     * [Beispiel-querys](Beispiel-Querys)
     * [NodeJs-Implementation](NodeJs-Implementation)
