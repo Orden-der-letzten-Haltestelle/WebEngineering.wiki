@@ -6,7 +6,6 @@
     * [NodeJs-Implementation](NodeJs-Implementation)
     * [pgAdmin](pgAdmin)
 * [Frontend](Frontend)
-    * [🔗 Design](https://www.figma.com/design/JDY6IpYP9ODDSZLWvMKJ4Z/Webengineering-MockUP?node-id=0-1&p=f&t=AITnklbdhvjjiAT5-0)
     * Mockup/User-manual PDF [mockup.pdf](https://github.com/user-attachments/files/21170914/mockup.pdf)
     * [Create-a-new-page](Create-a-new-page)
     * [Components](Components)
