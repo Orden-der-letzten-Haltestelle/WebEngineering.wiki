@@ -4,7 +4,6 @@
 * [Database](Database)
     * [Beispiel-querys](Beispiel-Querys)
     * [NodeJs-Implementation](NodeJs-Implementation)
-    * [pgAdmin](pgAdmin)
 * [Frontend](Frontend)
     * Mockup/User-manual PDF [mockup.pdf](https://github.com/user-attachments/files/21170914/mockup.pdf)
     * [Create-a-new-page](Create-a-new-page)
