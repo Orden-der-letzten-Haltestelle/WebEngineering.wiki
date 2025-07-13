@@ -1,8 +1,8 @@
 # UX Design
-<img width="1186" height="721" alt="image" src="https://github.com/user-attachments/assets/98a31600-dd22-43c9-9984-b5456c6d69e6" />
+<img width="760" height="461" alt="uxdesign" src="https://github.com/user-attachments/assets/6bb870ee-edfa-4bcf-b4aa-764c4bb98918" />
 
 # Architecture
-<img width="972" height="864" alt="image" src="https://github.com/user-attachments/assets/0ca6a6a7-abdb-4275-8ea6-c3c18928aba1" />
+<img width="622" height="553" alt="archtitektur" src="https://github.com/user-attachments/assets/77623387-cdb0-4665-b3dc-59a3a42804e4" />
 
 
 # Monolyth
