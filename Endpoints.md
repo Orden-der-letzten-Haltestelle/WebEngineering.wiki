@@ -46,6 +46,7 @@ Usefull link for Routing using Express: [Routing](https://expressjs.com/en/guide
 | PUT    | `/api/user/:userId/role/makeAdmin`                     | admin |    | Change the Role of the User                |
 | PUT    | `/api/user/:userId/role/makeNoAdmin`                     | admin |    | Change the Role of the User                |
 | DELETE | `/api/user/delete`                       | user | ❌          | Delete your own account                           |
+| DELETE | `/api/user/byId/delete/:userId`                       | admin | ❌          | Delete the account with the given id                           |
 
 Legend
 | Logo | Description           |
