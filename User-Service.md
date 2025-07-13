@@ -9,6 +9,7 @@
 - [Make Admin](#make-admin)
 - [Revoke Admin](#revoke-admin)
 - [Get All Users](#get-all-users)
+- [DELETE User (per Id)](#delete-user-per-id)
 
 
 # DELETE User (self)
@@ -326,3 +327,28 @@ User muss `admin` sein
 ### Errors
 
 - 500 (server Error)
+
+# DELETE User (per Id)
+
+Löschen eines Nutzers mit der angegebenen Id
+
+## Endpoint
+
+```
+DELETE /api/user/byId/delete/:userId
+```
+
+## Sicherheit
+
+User muss `admin` sein
+
+## Response
+
+### 200
+
+keine Rückgabe
+
+### Errors
+
+- 500 (server Error)
+- 404 (NotFound)
