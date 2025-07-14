@@ -6,7 +6,7 @@
     * [NodeJs-Implementation](NodeJs-Implementation)
 * [Frontend](Frontend)
     * Mockup PDF [mockup.pdf] [Mockup_Orden_der_letzten_Haltestelle.pdf](https://github.com/user-attachments/files/21217339/Mockup_Orden_der_letzten_Haltestelle.pdf)
-    * User-manual (https://scribehow.com/shared/User_manual_for_Orden_der_letzten_Haltestelle-Webshop__Mwf7RSZPR9GaBqf1HmIiZQ)
+    * [User-manual] (https://scribehow.com/shared/User_manual_for_Orden_der_letzten_Haltestelle-Webshop__Mwf7RSZPR9GaBqf1HmIiZQ)
     * [Create-a-new-page](Create-a-new-page)
     * [Components](Components)
 * [Backend](Backend)
