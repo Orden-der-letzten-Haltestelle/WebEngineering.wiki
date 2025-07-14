@@ -5,7 +5,8 @@
     * [Beispiel-querys](Beispiel-Querys)
     * [NodeJs-Implementation](NodeJs-Implementation)
 * [Frontend](Frontend)
-    * Mockup/User-manual PDF [mockup.pdf](https://github.com/user-attachments/files/21170914/mockup.pdf)
+    * Mockup/User-manual PDF [mockup.pdf]
+[Mockup_Orden_der_letzten_Haltestelle.pdf](https://github.com/user-attachments/files/21217339/Mockup_Orden_der_letzten_Haltestelle.pdf)
     * [Create-a-new-page](Create-a-new-page)
     * [Components](Components)
 * [Backend](Backend)
